@@ -9,15 +9,15 @@ This plot shows the time for the second pendulum to flip, represented as a colou
 </p>
 
 ### Tiny Variances
-For a variance of one billionth of a radian in the starting position, we can plot the x-position of the second pendulum over time. Doing that for each variation gives us a 3D plot that we can look at.
+For a variance of one billionth of a degree in the starting position, we can plot the x-position of the second pendulum over time. Doing that for each variation gives us a 3D plot that we can look at.
 
 <p align="center">
-    <img src="200_variations.png">
+    <img src="200_variations.png" width=75%>
 </p>
 
 As you can see from the plot, each pendulum stays relatively in sync until 40-45 seconds, where there is a slight variation. After 60 seconds, there is nothing but noise. 
 
-<ins>To put into perspective how small of a variation this is, if you point a laser on a wall 1000km away and another laser one billionth of a radian to either side, the distance between the lasers would be 1mm.</ins>
+<ins>To put into perspective how small of a variation this is, if you point a laser at the moon and another laser one billionth of a degree to the side, the distance between the lasers would be about 7mm.</ins>
 
 ---
 

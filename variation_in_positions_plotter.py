@@ -35,7 +35,7 @@ def main():
 
     X, Y = np.meshgrid(np.arange(num_variations), t_eval, indexing="ij")
     ax.plot_surface(X, Y, Z, cmap="viridis")
-    ax.set_xlabel("Variation in Theta1 (Multiples of 1e-6)")
+    ax.set_xlabel("Variation in Theta1 (Multiples of 1e-9 degrees)")
     ax.set_ylabel("Time")
     ax.set_zlabel("X_2 Coordinate")
     plt.show()
