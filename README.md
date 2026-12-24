@@ -25,8 +25,9 @@ As you can see from the plot, each pendulum stays relatively in sync until 40-45
 
 Let $`m_1,\ m_2,\ l_1,\ l_2,\ \theta_1,\ \theta_2`$ be the masses of 2 point masses, lengths of 2 pendulums in series, and the angles between each pendulum from the vertical.
 <p align="center">
-    <img src="https://rcoulon.perso.math.cnrs.fr/improject/pendulum/img/schema_huf820ddb0f963e8302fe4bb2103d1c2ac_52142_2000x2000_fit_q90_lanczos.jpg" width=50%>
+    <img src="pendulum_diagram.png" alt="Double pendulum with masses m1 and m2, lengths l1 and l2, and angles theta1 and theta2 from the vertical" width=50%>
 </p>
+
 ## Deriving Position and Velocity
 
 We can derive the positions of each mass in a cartesian coordinate system:
